@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  /* High-Energy Cyber-Mint Palette */
+  --color-bg-dark: #0f1021;    /* Almost black-violet */
+  --color-bg-deep: #1a1b3a;    /* Deep space violet */
+  --color-accent-cyan: #22d3ee; /* Electric Cyan */
+  --color-accent-mint: #4ade80; /* Bright Mint */
+  --color-text-soft: #c7d2fe; /* Soft lavender text */
+}
+
+body {
+  background-color: var(--color-bg-dark);
+  color: #ffffff;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
